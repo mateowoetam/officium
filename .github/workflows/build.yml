@@ -111,7 +111,7 @@ jobs:
           sep-annotations: " "
 
       - name: Build image
-        uses: redhat-actions/buildah-build@7a95fa7ee0f02d552a32753e7414641a04307056
+        uses: redhat-actions/buildah-build@3a51aade9afa17e5c78256bcbe2e1ee08c7b995b
         id: build
         with:
           containerfiles: Containerfile
